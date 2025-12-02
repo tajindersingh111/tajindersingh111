@@ -5,7 +5,7 @@
 <h3 align="center">A Passionate and inquisitive developer </h3>
 
 # 💫 About Me:
-- 😊 Final Year BTech Computer Science undergraduate <br>- ✨I am exploring different tech stacks<br>- 🌱 I’m currently working on my startup **Stucknot**<br>- 🎉 Open to collaboration and team up for Hackathons<br>- 📫 How to reach me **tajindsingh012@gmail.com**<br>
+- 😊 Final Year BTech Artificial Intelligence and Machine Learning undergraduate <br>- ✨I am exploring different tech stacks<br>- 🎉 Open to collaboration and team up for Hackathons<br>- 📫 How to reach me **tajindsingh012@gmail.com**<br>
 
 
 ## 🌐 Socials:
